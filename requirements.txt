@@ -1,0 +1,9 @@
+google-genai
+langgraph
+langchain-core
+tavily-python
+PyMuPDF
+sentence-transformers
+chromadb
+streamlit
+python-dotenv
